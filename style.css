@@ -1,0 +1,145 @@
+
+
+/***************************************************Nav bar **********************************************/
+
+body {
+background-color :#12132a;
+margin: 0;
+padding: 0;
+position: relative;
+overflow: hidden;
+
+}
+
+nav {
+display: flex;
+justify-content :space-between;
+align-items:center;
+background-color :#12132a;
+height:6rem;
+width: 100%;
+padding-right: 2rem;
+padding-left: 5rem;
+box-sizing: border-box;
+}
+
+nav .logo {
+
+    width: 11rem;
+    height: 3.44rem;
+}
+nav .nav-buttons a {
+color:#393a55 ;
+margin-right :3rem;
+font-size : 1.5rem;
+}
+#Sign-in {
+
+color:white;
+padding: 0.4rem 1.5rem;
+border: 0.1rem Solid white;
+}
+nav .nav-buttons a:hover  {
+
+    color: white;
+    text-decoration: underline;
+}
+
+
+/*Hero Section*/
+
+.hero-section {
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48rem;
+    margin-top: 4rem;
+}
+.hero-section .first-part {
+
+    display: flex;
+    flex-direction: column;
+   
+}
+.hero-section .second-part img{
+width: 48.625 rem;
+height: 61.125 rem;
+margin-top: 4.5rem;
+
+}
+.hero-section .first-part h1 {
+
+color :white;
+font-size: 5rem;
+margin-bottom: 0;
+
+
+}
+.hero-section .first-part p {
+  color :#3b3e5b;
+  font-size: 1.2rem;
+  padding-bottom: 1rem;
+
+}
+#Explore-now{
+
+color:white;
+padding: 0.4rem 1.7rem;
+border: 0.15rem Solid white;
+font-weight: bolder;
+}
+.hero-section .first-part .explore {
+  color :#3b3e5b;
+  font-size: 1.2rem;
+  padding-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+#arrows .num {
+
+    color: white;
+}
+#arrows {
+font-size: 1.3rem;
+font-weight :bold;
+}
+main {
+    position: relative;
+    z-index: 1; 
+}
+main::before {
+    content: '';
+    position: absolute;
+    
+    top: -15%; 
+    left: 6.5%; 
+    width: 470px; 
+    height: 470px; 
+    
+    background: radial-gradient(circle, rgba(112, 120, 255, 0.4) 0%, transparent 60%); 
+    filter: blur(100px); 
+    z-index: 0; 
+    pointer-events: none;
+    border-radius: 50%; 
+}
+
+
+.hero-bar {
+display: flex;
+justify-content: center;  
+align-items: center;
+gap:7rem;
+width: 100vw;
+height: 9rem;
+background-color:#162446;
+box-sizing: border-box;
+}
+.hero-bar img {
+width: 15rem;
+height: 6rem;
+
+}
+
