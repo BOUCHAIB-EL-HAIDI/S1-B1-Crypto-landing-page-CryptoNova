@@ -569,3 +569,59 @@ color: #3a3b58;
     object-fit: contain; 
     display: block; 
 }
+
+
+
+/* Eighth Section About Us  */
+
+.eighth-section-about-us {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+    padding: 0 5rem; 
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.eighth-section-about-us .header-part-8 {
+    margin-bottom: 3rem;
+    max-width: 900px;
+}
+
+.eighth-section-about-us .header-part-8 h2 {
+  
+    color: #8c2c73; 
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.eighth-section-about-us .header-part-8 h1 {
+   
+    color: white;
+    font-size: 3.5rem; 
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.eighth-section-about-us .header-part-8 p {
+    
+    color: #3b3e5b; 
+    font-size: 1.2rem;
+}
+
+.eighth-section-about-us .map-part-8 {
+    width: 100%;
+    
+    max-width: 1200px; 
+}
+
+.eighth-section-about-us .map-part-8 img {
+   
+    width: 100%; 
+    height: auto;
+    display: block;
+}
